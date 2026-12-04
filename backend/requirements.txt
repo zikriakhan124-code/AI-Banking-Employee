@@ -1,4 +1,10 @@
 fastapi
 uvicorn
-pymongo
 python-dotenv
+firebase-admin
+python-multipart
+reportlab
+opencv-python
+numpy
+Pillow
+pytesseract
